@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1548471557873610752",
+    "conversation_id": "2115337584641704288",
+    "created_at": "2026-10-29T12:54:40.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T13:54:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115789413758406767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1465701827006328832",
+          "start": 0,
+          "username": "nao_kizuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115789413758406767",
+    "in_reply_to_user_id": "1465701827006328832",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115337584641704288",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nao_kizuki 👍"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1548471557873610752",
+        "conversation_id": "2115337584641704288",
+        "created_at": "2026-10-29T12:54:40.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:54:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115789413758406767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1465701827006328832",
+              "start": 0,
+              "username": "nao_kizuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115789413758406767",
+        "in_reply_to_user_id": "1465701827006328832",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115337584641704288",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nao_kizuki 👍"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701827006328832",
+        "conversation_id": "2115337584641704288",
+        "created_at": "2026-10-28T06:59:15.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:59:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115337584641704288"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115337584641704288",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 6722,
+          "like_count": 446,
+          "quote_count": 0,
+          "reply_count": 47,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "今とっても良いことした！！徳を積んだ！！\nよし！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-17T00:56:28.000Z",
+        "description": "视监我的账号时就做好接受我的另一面的准备吧",
+        "id": "1548471557873610752",
+        "is_identity_verified": false,
+        "location": "世纪末端之界裂之结界处(^_^) ",
+        "most_recent_tweet_id": "2115789413758406767",
+        "name": "in2dtt",
+        "pinned_tweet_id": "2095937154006606101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1548471557873610752/1678096441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091032114410160128/qTtzXNRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29005,
+          "following_count": 342,
+          "like_count": 11672,
+          "listed_count": 23,
+          "media_count": 828,
+          "tweet_count": 3278
+        },
+        "url": "",
+        "username": "In2dTt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:19:17.000Z",
+        "description": "お団子ヘアの人！HoneyWorksサウンドプロデュースアイドル/高嶺のなでしこ@takanenofficial /黄色/あなたの鳥🐥TikTok→せんしゅちゃん/毎日使って！→ #気づいて城月 ファンクラブメール返信→ #城月選手へ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 97,
+                "start": 90,
+                "tag": "気づいて城月"
+              },
+              {
+                "end": 117,
+                "start": 111,
+                "tag": "城月選手へ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "takanenofficial"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@nao_kizuki?_t…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@nao_kizuki?_t=8g6DftE52UU&_r=1",
+                "start": 0,
+                "url": "https://t.co/DifjlreuQs"
+              }
+            ]
+          }
+        },
+        "id": "1465701827006328832",
+        "is_identity_verified": false,
+        "location": "ホラー、ダーク系🫶　ファンネーム的な→城月菜央の監督",
+        "most_recent_tweet_id": "2115788153894347162",
+        "name": "城月菜央(きづきなお)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701827006328832/1791199984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110386666628427776/Bs0qoIGf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28653,
+          "following_count": 413,
+          "like_count": 16834,
+          "listed_count": 373,
+          "media_count": 2670,
+          "tweet_count": 12336
+        },
+        "url": "https://t.co/DifjlreuQs",
+        "username": "nao_kizuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

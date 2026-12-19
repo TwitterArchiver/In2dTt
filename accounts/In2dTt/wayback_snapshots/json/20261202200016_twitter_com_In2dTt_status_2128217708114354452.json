@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1548471557873610752",
+    "conversation_id": "2128044715249701238",
+    "created_at": "2026-12-02T20:00:16.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:00:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128217708114354452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1355790015104647169",
+          "start": 0,
+          "username": "__nagibLVe__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128217708114354452",
+    "in_reply_to_user_id": "1355790015104647169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128103835357114847",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@__nagibLVe__ 爱你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1548471557873610752",
+        "conversation_id": "2128044715249701238",
+        "created_at": "2026-12-02T20:00:16.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:00:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128217708114354452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1355790015104647169",
+              "start": 0,
+              "username": "__nagibLVe__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128217708114354452",
+        "in_reply_to_user_id": "1355790015104647169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128103835357114847",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__nagibLVe__ 爱你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1355790015104647169",
+        "conversation_id": "2128044715249701238",
+        "created_at": "2026-12-02T12:27:47.000Z",
+        "display_text_range": [
+          8,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:27:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128103835357114847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1548471557873610752",
+              "start": 0,
+              "username": "In2dTt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128103835357114847",
+        "in_reply_to_user_id": "1548471557873610752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 72,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128044715249701238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@In2dTt 來和我玩 高鐵又快又便宜 你可以住我家"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-17T00:56:28.000Z",
+        "description": "视监我的账号时就做好接受我的另一面的准备吧",
+        "id": "1548471557873610752",
+        "is_identity_verified": false,
+        "location": "世纪末端之界裂之结界处(^_^) ",
+        "most_recent_tweet_id": "2128217708114354452",
+        "name": "in2dtt",
+        "pinned_tweet_id": "2095937154006606101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1548471557873610752/1678096441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091032114410160128/qTtzXNRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28869,
+          "following_count": 342,
+          "like_count": 11691,
+          "listed_count": 22,
+          "media_count": 834,
+          "tweet_count": 3304
+        },
+        "url": "",
+        "username": "In2dTt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-31T08:08:33.000Z",
+        "description": "^_^（╹◡╹)⭐️中文/日本語/ENG⭕️\nDM歡迎",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/nagiblve_?igsh…",
+                "end": 23,
+                "expanded_url": "https://instagram.com/nagiblve_?igshid=NGVhN2U2NjQ0Yg%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/SFC17ExMpN"
+              }
+            ]
+          }
+        },
+        "id": "1355790015104647169",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128103835357114847",
+        "name": "森川なぎ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1355790015104647169/1700103966",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984533980021211136/97-SGejt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 353,
+          "following_count": 183,
+          "like_count": 15435,
+          "listed_count": 0,
+          "media_count": 340,
+          "tweet_count": 971
+        },
+        "url": "https://t.co/SFC17ExMpN",
+        "username": "__nagibLVe__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

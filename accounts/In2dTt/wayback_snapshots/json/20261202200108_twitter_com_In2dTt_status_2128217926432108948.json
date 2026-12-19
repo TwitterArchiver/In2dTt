@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1548471557873610752",
+    "conversation_id": "2122585037107519825",
+    "created_at": "2026-12-02T20:01:08.000Z",
+    "display_text_range": [
+      9,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:01:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128217926432108948"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2119985327914008576",
+          "start": 0,
+          "username": "YGuYYYF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128217926432108948",
+    "in_reply_to_user_id": "2119985327914008576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122585037107519825",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YGuYYYF 我发不了推特私信 我看到你留言了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1548471557873610752",
+        "conversation_id": "2122585037107519825",
+        "created_at": "2026-12-02T20:01:08.000Z",
+        "display_text_range": [
+          9,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:01:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128217926432108948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2119985327914008576",
+              "start": 0,
+              "username": "YGuYYYF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128217926432108948",
+        "in_reply_to_user_id": "2119985327914008576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122585037107519825",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YGuYYYF 我发不了推特私信 我看到你留言了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119985327914008576",
+        "conversation_id": "2122585037107519825",
+        "created_at": "2026-11-17T06:58:03.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T07:58:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122585037107519825"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122585037107519825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "找个南京的steam游戏搭子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-17T00:56:28.000Z",
+        "description": "视监我的账号时就做好接受我的另一面的准备吧",
+        "id": "1548471557873610752",
+        "is_identity_verified": false,
+        "location": "世纪末端之界裂之结界处(^_^) ",
+        "most_recent_tweet_id": "2128217926432108948",
+        "name": "in2dtt",
+        "pinned_tweet_id": "2095937154006606101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1548471557873610752/1678096441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091032114410160128/qTtzXNRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28869,
+          "following_count": 342,
+          "like_count": 11691,
+          "listed_count": 22,
+          "media_count": 834,
+          "tweet_count": 3307
+        },
+        "url": "",
+        "username": "In2dTt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-10T02:48:53.000Z",
+        "description": "",
+        "id": "2119985327914008576",
+        "is_identity_verified": false,
+        "location": "中国江苏南京",
+        "most_recent_tweet_id": "2126706496016982455",
+        "name": "Y Gu",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 141,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "YGuYYYF",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

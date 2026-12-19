@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123761381472428032"
+      ]
+    },
+    "author_id": "1548471557873610752",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2123761388107833435",
+    "created_at": "2026-11-20T12:52:27.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:52:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123761388107833435"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CGtVIzeICi",
+          "end": 54,
+          "expanded_url": "https://x.com/In2dTt/status/2123761388107833435/photo/1",
+          "media_key": "3_2123761381472428032",
+          "start": 31,
+          "url": "https://t.co/CGtVIzeICi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123761388107833435",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123761381472428032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "听不懂你说的那些什么哲学摇滚和电影 接下来吃什么我肚子饿了呀 https://t.co/CGtVIzeICi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123761381472428032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkduWpbYAANhhU.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123761381472428032"
+          ]
+        },
+        "author_id": "1548471557873610752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2123761388107833435",
+        "created_at": "2026-11-20T12:52:27.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:52:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123761388107833435"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CGtVIzeICi",
+              "end": 54,
+              "expanded_url": "https://x.com/In2dTt/status/2123761388107833435/photo/1",
+              "media_key": "3_2123761381472428032",
+              "start": 31,
+              "url": "https://t.co/CGtVIzeICi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123761388107833435",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123761381472428032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "听不懂你说的那些什么哲学摇滚和电影 接下来吃什么我肚子饿了呀 https://t.co/CGtVIzeICi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-17T00:56:28.000Z",
+        "description": "视监我的账号时就做好接受我的另一面的准备吧",
+        "id": "1548471557873610752",
+        "is_identity_verified": false,
+        "location": "世纪末端之界裂之结界处(^_^) ",
+        "most_recent_tweet_id": "2123761388107833435",
+        "name": "in2dtt",
+        "pinned_tweet_id": "2095937154006606101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1548471557873610752/1678096441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091032114410160128/qTtzXNRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28896,
+          "following_count": 344,
+          "like_count": 11654,
+          "listed_count": 23,
+          "media_count": 832,
+          "tweet_count": 3290
+        },
+        "url": "",
+        "username": "In2dTt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

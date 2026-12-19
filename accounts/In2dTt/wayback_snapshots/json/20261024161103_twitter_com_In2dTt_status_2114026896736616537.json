@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113917492787843072",
+        "3_2113917518595391488"
+      ],
+      "media_source_tweet_id": [
+        "2113917887207669983",
+        "2113917887207669983"
+      ]
+    },
+    "author_id": "1548471557873610752",
+    "conversation_id": "2114026896736616537",
+    "created_at": "2026-10-24T16:11:03.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T17:11:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114026896736616537"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 36,
+          "tag": "GUMI"
+        },
+        {
+          "end": 50,
+          "start": 42,
+          "tag": "Megpoid"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1164913340969172994",
+          "start": 3,
+          "username": "morimorienoki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BI8jWkEmoz",
+          "end": 74,
+          "expanded_url": "https://x.com/morimorienoki/status/2113917887207669983/photo/1",
+          "media_key": "3_2113917492787843072",
+          "start": 51,
+          "url": "https://t.co/BI8jWkEmoz"
+        },
+        {
+          "display_url": "pic.x.com/BI8jWkEmoz",
+          "end": 74,
+          "expanded_url": "https://x.com/morimorienoki/status/2113917887207669983/photo/1",
+          "media_key": "3_2113917518595391488",
+          "start": 51,
+          "url": "https://t.co/BI8jWkEmoz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114026896736616537",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2113917492787843072"
+      },
+      {
+        "media_key": "3_2113917518595391488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113917887207669983",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @morimorienoki: いつまでもあなたが大好きだから\n\n#GUMI #Megpoid https://t.co/BI8jWkEmoz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1556,
+        "media_key": "3_2113917492787843072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVYkwnoakAAKfYl.jpg",
+        "width": 1258
+      },
+      {
+        "height": 1556,
+        "media_key": "3_2113917518595391488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVYkyHxagAAfiNx.jpg",
+        "width": 1258
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113917492787843072",
+            "3_2113917518595391488"
+          ],
+          "media_source_tweet_id": [
+            "2113917887207669983",
+            "2113917887207669983"
+          ]
+        },
+        "author_id": "1548471557873610752",
+        "conversation_id": "2114026896736616537",
+        "created_at": "2026-10-24T16:11:03.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:11:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114026896736616537"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 36,
+              "tag": "GUMI"
+            },
+            {
+              "end": 50,
+              "start": 42,
+              "tag": "Megpoid"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1164913340969172994",
+              "start": 3,
+              "username": "morimorienoki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BI8jWkEmoz",
+              "end": 74,
+              "expanded_url": "https://x.com/morimorienoki/status/2113917887207669983/photo/1",
+              "media_key": "3_2113917492787843072",
+              "start": 51,
+              "url": "https://t.co/BI8jWkEmoz"
+            },
+            {
+              "display_url": "pic.x.com/BI8jWkEmoz",
+              "end": 74,
+              "expanded_url": "https://x.com/morimorienoki/status/2113917887207669983/photo/1",
+              "media_key": "3_2113917518595391488",
+              "start": 51,
+              "url": "https://t.co/BI8jWkEmoz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114026896736616537",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113917492787843072"
+          },
+          {
+            "media_key": "3_2113917518595391488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113917887207669983",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @morimorienoki: いつまでもあなたが大好きだから\n\n#GUMI #Megpoid https://t.co/BI8jWkEmoz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113917492787843072",
+            "3_2113917518595391488"
+          ]
+        },
+        "author_id": "1164913340969172994",
+        "conversation_id": "2113917887207669983",
+        "created_at": "2026-10-24T08:57:53.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T09:57:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113917887207669983"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "GUMI"
+            },
+            {
+              "end": 31,
+              "start": 23,
+              "tag": "Megpoid"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BI8jWkEmoz",
+              "end": 55,
+              "expanded_url": "https://x.com/morimorienoki/status/2113917887207669983/photo/1",
+              "media_key": "3_2113917492787843072",
+              "start": 32,
+              "url": "https://t.co/BI8jWkEmoz"
+            },
+            {
+              "display_url": "pic.x.com/BI8jWkEmoz",
+              "end": 55,
+              "expanded_url": "https://x.com/morimorienoki/status/2113917887207669983/photo/1",
+              "media_key": "3_2113917518595391488",
+              "start": 32,
+              "url": "https://t.co/BI8jWkEmoz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113917887207669983",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113917492787843072"
+          },
+          {
+            "media_key": "3_2113917518595391488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1017,
+          "impression_count": 195822,
+          "like_count": 16858,
+          "quote_count": 78,
+          "reply_count": 11,
+          "retweet_count": 2107
+        },
+        "reply_settings": "everyone",
+        "text": "いつまでもあなたが大好きだから\n\n#GUMI #Megpoid https://t.co/BI8jWkEmoz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-17T00:56:28.000Z",
+        "description": "视监我的账号时就做好接受我的另一面的准备吧",
+        "id": "1548471557873610752",
+        "is_identity_verified": false,
+        "location": "世纪末端之界裂之结界处(^_^) ",
+        "most_recent_tweet_id": "2114026896736616537",
+        "name": "in2dtt",
+        "pinned_tweet_id": "2095937154006606101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1548471557873610752/1678096441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091032114410160128/qTtzXNRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29020,
+          "following_count": 342,
+          "like_count": 11627,
+          "listed_count": 23,
+          "media_count": 829,
+          "tweet_count": 3281
+        },
+        "url": "",
+        "username": "In2dTt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-23T14:52:45.000Z",
+        "description": "合成音声/TOA/ZTP🔸20↑ \nｻﾌﾞ@enokioishi_yo\n⚠︎No unauthorized reproduction or use for AI training.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 21,
+                "username": "enokioishi_yo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/morimorienoki?…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/morimorienoki?t=LRnGoP&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/vwXCM8ZGHZ"
+              }
+            ]
+          }
+        },
+        "id": "1164913340969172994",
+        "is_identity_verified": false,
+        "location": "AI学習、無断転載禁止⚠︎個人依頼受付✖︎",
+        "most_recent_tweet_id": "2113982239818277059",
+        "name": "五十嵐",
+        "pinned_tweet_id": "1913866904332390876",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1164913340969172994/1755065253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1785887593093316608/6ULocw7w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21233,
+          "following_count": 106,
+          "like_count": 3370,
+          "listed_count": 61,
+          "media_count": 519,
+          "tweet_count": 4596
+        },
+        "url": "https://t.co/vwXCM8ZGHZ",
+        "username": "morimorienoki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

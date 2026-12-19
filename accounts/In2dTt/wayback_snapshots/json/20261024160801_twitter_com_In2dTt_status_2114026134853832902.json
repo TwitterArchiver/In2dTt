@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113959011519537152",
+        "13_2113959011565674496",
+        "13_2113959011586572288"
+      ],
+      "media_source_tweet_id": [
+        "2113959022638600453",
+        "2113959022638600453",
+        "2113959022638600453"
+      ]
+    },
+    "author_id": "1548471557873610752",
+    "conversation_id": "2114026134853832902",
+    "created_at": "2026-10-24T16:08:01.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T17:08:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114026134853832902"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1880842608370659328",
+          "start": 3,
+          "username": "caru_c1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fuvcAiCFzd",
+          "end": 53,
+          "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+          "media_key": "13_2113959011519537152",
+          "start": 30,
+          "url": "https://t.co/fuvcAiCFzd"
+        },
+        {
+          "display_url": "pic.x.com/fuvcAiCFzd",
+          "end": 53,
+          "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+          "media_key": "13_2113959011565674496",
+          "start": 30,
+          "url": "https://t.co/fuvcAiCFzd"
+        },
+        {
+          "display_url": "pic.x.com/fuvcAiCFzd",
+          "end": 53,
+          "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+          "media_key": "13_2113959011586572288",
+          "start": 30,
+          "url": "https://t.co/fuvcAiCFzd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114026134853832902",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2113959011519537152"
+      },
+      {
+        "media_key": "13_2113959011565674496"
+      },
+      {
+        "media_key": "13_2113959011586572288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 530
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113959022638600453",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @caru_c1: ocぴうちゃん♡   _   ♡ https://t.co/fuvcAiCFzd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1200,
+        "height": 720,
+        "media_key": "13_2113959011519537152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113959011519537152/img/vWK_4G08GnHvR1a1.jpg",
+        "public_metrics": {
+          "view_count": 5178
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011519537152/vid/avc1/308x270/pD_VKYN10TK3mN9f.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011519537152/vid/avc1/410x360/kCKEVG5HHh-83Hpb.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011519537152/vid/avc1/822x720/HKrmC4rInNRair5z.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113959011519537152/pl/YyimVAIETMgRyrL-.m3u8"
+          }
+        ],
+        "width": 822
+      },
+      {
+        "duration_ms": 1700,
+        "height": 720,
+        "media_key": "13_2113959011565674496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113959011565674496/img/O9KYLt_GRHoMcoTR.jpg",
+        "public_metrics": {
+          "view_count": 551
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011565674496/vid/avc1/310x270/DRDNJNZsUs7Xdxsb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011565674496/vid/avc1/414x360/YacjDLPTVK3doHmn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011565674496/vid/avc1/828x720/Q8Z3oBydiLX-FEQG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113959011565674496/pl/swJ4P1vUmPnWTLM5.m3u8"
+          }
+        ],
+        "width": 828
+      },
+      {
+        "duration_ms": 1000,
+        "height": 720,
+        "media_key": "13_2113959011586572288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113959011586572288/img/1pir3u--RAyXYKn3.jpg",
+        "public_metrics": {
+          "view_count": 1068
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011586572288/vid/avc1/316x270/xA18VDzfaVj8hvc5.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011586572288/vid/avc1/422x360/VHoDw5ZKE221fP98.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113959011586572288/vid/avc1/844x720/3NUoiuV-5ItzfFFv.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113959011586572288/pl/MBXhTx5I326y38zO.m3u8"
+          }
+        ],
+        "width": 844
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113959011519537152",
+            "13_2113959011565674496",
+            "13_2113959011586572288"
+          ],
+          "media_source_tweet_id": [
+            "2113959022638600453",
+            "2113959022638600453",
+            "2113959022638600453"
+          ]
+        },
+        "author_id": "1548471557873610752",
+        "conversation_id": "2114026134853832902",
+        "created_at": "2026-10-24T16:08:01.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:08:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114026134853832902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1880842608370659328",
+              "start": 3,
+              "username": "caru_c1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fuvcAiCFzd",
+              "end": 53,
+              "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+              "media_key": "13_2113959011519537152",
+              "start": 30,
+              "url": "https://t.co/fuvcAiCFzd"
+            },
+            {
+              "display_url": "pic.x.com/fuvcAiCFzd",
+              "end": 53,
+              "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+              "media_key": "13_2113959011565674496",
+              "start": 30,
+              "url": "https://t.co/fuvcAiCFzd"
+            },
+            {
+              "display_url": "pic.x.com/fuvcAiCFzd",
+              "end": 53,
+              "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+              "media_key": "13_2113959011586572288",
+              "start": 30,
+              "url": "https://t.co/fuvcAiCFzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114026134853832902",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2113959011519537152"
+          },
+          {
+            "media_key": "13_2113959011565674496"
+          },
+          {
+            "media_key": "13_2113959011586572288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 530
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113959022638600453",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @caru_c1: ocぴうちゃん♡   _   ♡ https://t.co/fuvcAiCFzd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113959011519537152",
+            "13_2113959011565674496",
+            "13_2113959011586572288"
+          ]
+        },
+        "author_id": "1880842608370659328",
+        "conversation_id": "2113959022638600453",
+        "created_at": "2026-10-24T11:41:21.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T12:41:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113959022638600453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fuvcAiCFzd",
+              "end": 40,
+              "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+              "media_key": "13_2113959011519537152",
+              "start": 17,
+              "url": "https://t.co/fuvcAiCFzd"
+            },
+            {
+              "display_url": "pic.x.com/fuvcAiCFzd",
+              "end": 40,
+              "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+              "media_key": "13_2113959011565674496",
+              "start": 17,
+              "url": "https://t.co/fuvcAiCFzd"
+            },
+            {
+              "display_url": "pic.x.com/fuvcAiCFzd",
+              "end": 40,
+              "expanded_url": "https://x.com/caru_c1/status/2113959022638600453/video/1",
+              "media_key": "13_2113959011586572288",
+              "start": 17,
+              "url": "https://t.co/fuvcAiCFzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113959022638600453",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2113959011519537152"
+          },
+          {
+            "media_key": "13_2113959011565674496"
+          },
+          {
+            "media_key": "13_2113959011586572288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 663,
+          "impression_count": 40645,
+          "like_count": 5977,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 530
+        },
+        "reply_settings": "everyone",
+        "text": "ocぴうちゃん♡   _   ♡ https://t.co/fuvcAiCFzd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-17T00:56:28.000Z",
+        "description": "视监我的账号时就做好接受我的另一面的准备吧",
+        "id": "1548471557873610752",
+        "is_identity_verified": false,
+        "location": "世纪末端之界裂之结界处(^_^) ",
+        "most_recent_tweet_id": "2114026134853832902",
+        "name": "in2dtt",
+        "pinned_tweet_id": "2095937154006606101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1548471557873610752/1678096441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091032114410160128/qTtzXNRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29020,
+          "following_count": 342,
+          "like_count": 11623,
+          "listed_count": 23,
+          "media_count": 829,
+          "tweet_count": 3280
+        },
+        "url": "",
+        "username": "In2dTt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T05:00:52.000Z",
+        "description": "さぶ（ご依頼絵など）→@ca2_02 \nai×無断転載×アイコン使用×\nいろいろ→https://t.co/vTX7WNnaKZ\nBOOTH→https://t.co/wZFhuoSw7k",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 11,
+                "username": "ca2_02"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/caru",
+                "end": 64,
+                "expanded_url": "http://lit.link/caru",
+                "start": 41,
+                "url": "https://t.co/vTX7WNnaKZ"
+              },
+              {
+                "display_url": "caruc1.booth.pm",
+                "end": 94,
+                "expanded_url": "https://caruc1.booth.pm",
+                "start": 71,
+                "url": "https://t.co/wZFhuoSw7k"
+              }
+            ]
+          }
+        },
+        "id": "1880842608370659328",
+        "is_identity_verified": false,
+        "location": "かる",
+        "most_recent_tweet_id": "2113959022638600453",
+        "name": "caる",
+        "pinned_tweet_id": "2100145130401607896",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880842608370659328/1755925575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019741885561233408/bjL6ZZJT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35237,
+          "following_count": 88,
+          "like_count": 4637,
+          "listed_count": 109,
+          "media_count": 146,
+          "tweet_count": 358
+        },
+        "url": "",
+        "username": "caru_c1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
